@@ -1,0 +1,508 @@
+/* ---------- Général ---------- */
+* {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+	scroll-snap-type: y mandatory;
+}
+
+body {
+	margin: 0;
+	background-color: #fcfaf6;
+	color: #171717;
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 15px;
+	line-height: 1.6;
+}
+
+a {
+	color: #171717;
+	text-decoration: none;
+}
+
+h1, h2, h3, p {
+	margin-top: 0;
+}
+
+h2 {
+	font-size: 42px;
+	line-height: 1.2;
+	margin-bottom: 0;
+}
+
+.couleur {
+	color: #bd8d4e;
+}
+
+
+/* ---------- En-tete ---------- */
+header {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 70px;
+	padding: 0 60px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: #fcfaf6;
+	border-bottom: 1px solid #d7cdbd;
+	z-index: 10;
+}
+
+.logo {
+	font-size: 24px;
+	font-weight: bold;
+}
+
+nav ul {
+	display: flex;
+	gap: 40px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+nav a, .lien-contact {
+	font-size: 14px;
+	font-weight: bold;
+}
+
+nav a:hover, .lien-contact:hover {
+	color: #bd8d4e;
+}
+
+
+/* ---------- Sections ---------- */
+.ecran {
+	min-height: 100vh;
+	padding: 110px 60px 40px 60px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	scroll-snap-align: start;
+}
+
+.cadre {
+	width: 100%;
+	max-width: 1100px;
+	margin: 0 auto;
+}
+
+.titre-section {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+	margin-bottom: 50px;
+}
+
+.titre-section p {
+	max-width: 280px;
+	margin-bottom: 0;
+	color: #716b63;
+}
+
+.numero {
+	color: #bd8d4e;
+	font-size: 14px;
+	font-weight: bold;
+	margin-bottom: 10px;
+}
+
+
+/* ---------- Accueil ---------- */
+.accueil {
+	background-color: #f5f0e8;
+	align-items: center;
+	text-align: center;
+}
+
+.accueil img {
+	width: 230px;
+	height: 230px;
+	border-radius: 50%;
+	border: 3px solid #bd8d4e;
+	object-fit: cover;
+	margin-bottom: 25px;
+}
+
+.accueil h1 {
+	font-size: 50px;
+	margin-bottom: 20px;
+}
+
+.accueil p {
+	max-width: 650px;
+	color: #716b63;
+}
+
+
+/* ---------- Parcours ---------- */
+.parcours {
+	background-color: #f5f0e8;
+}
+
+.etapes {
+	display: flex;
+	gap: 30px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.etape {
+	width: 25%;
+	padding-top: 15px;
+	border-top: 3px solid #bd8d4e;
+}
+
+.etape-actuelle {
+	border-top: 3px solid #171717;
+}
+
+.date {
+	font-size: 13px;
+	color: #716b63;
+	margin-bottom: 8px;
+}
+
+.type {
+	font-size: 13px;
+	font-weight: bold;
+	color: #bd8d4e;
+	margin-bottom: 8px;
+}
+
+.etape h3 {
+	font-size: 18px;
+	margin-bottom: 5px;
+}
+
+.lieu {
+	color: #bd8d4e;
+	margin-bottom: 10px;
+}
+
+.description {
+	color: #716b63;
+	margin-bottom: 0;
+}
+
+
+/* ---------- Projets ---------- */
+.projets {
+	background-color: #fcfaf6;
+}
+
+.liste-projets {
+	display: flex;
+	gap: 25px;
+}
+
+.carte-projet {
+	width: 33%;
+	padding: 20px;
+	border: 1px solid #d7cdbd;
+	display: block;
+}
+
+.carte-projet:hover {
+	border: 1px solid #bd8d4e;
+}
+
+.image-projet {
+	height: 160px;
+	margin: 12px 0 18px 0;
+	background-color: #e4d7c4;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-size: 22px;
+}
+
+.carte-projet h3 {
+	font-size: 17px;
+	margin-bottom: 12px;
+}
+
+.voir {
+	color: #bd8d4e;
+	font-weight: bold;
+	margin-bottom: 0;
+}
+
+
+/* ---------- Competences ---------- */
+.competences {
+	background-color: #d6bd91;
+}
+
+.liste-competences {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	row-gap: 30px;
+}
+
+.categorie {
+	width: 48%;
+	padding-top: 15px;
+	border-top: 1px solid #171717;
+}
+
+.categorie h3 {
+	font-size: 16px;
+	margin-bottom: 12px;
+}
+
+.categorie ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.pastille {
+	display: block;
+	padding: 6px 14px;
+	border: 1px solid #171717;
+	border-radius: 20px;
+	font-size: 14px;
+}
+
+a.pastille:hover {
+	background-color: #171717;
+	color: #fcfaf6;
+}
+
+.sans-lien {
+	border: 1px dashed #171717;
+}
+
+.competences .numero {
+	color: #5c3f14;
+}
+
+
+/* ---------- Contact ---------- */
+.contact {
+	background-color: #171717;
+	color: #ffffff;
+}
+
+.contact-contenu {
+	display: flex;
+	align-items: center;
+	gap: 80px;
+}
+
+.contact-texte {
+	width: 50%;
+}
+
+.contact-texte p {
+	color: #b7b0a7;
+	max-width: 360px;
+}
+
+.contact-texte h2 {
+	margin-bottom: 20px;
+}
+
+.coordonnees {
+	width: 50%;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.coordonnees li {
+	padding: 18px 0;
+	border-bottom: 1px solid #3a3733;
+}
+
+.coordonnees span {
+	display: block;
+	font-size: 13px;
+	color: #8b857c;
+}
+
+.coordonnees a, .coordonnees p {
+	margin: 0;
+	font-size: 17px;
+	color: #ffffff;
+}
+
+.coordonnees a:hover {
+	color: #bd8d4e;
+}
+
+footer {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 50px;
+	padding-top: 15px;
+	border-top: 1px solid #3a3733;
+	font-size: 12px;
+	color: #8b857c;
+}
+
+footer a {
+	color: #8b857c;
+}
+
+
+/* ---------- Pages des projets ---------- */
+.page-projet {
+	min-height: 100vh;
+	padding: 110px 60px 60px 60px;
+}
+
+.page-projet .cadre {
+	max-width: 700px;
+}
+
+.retour {
+	display: block;
+	margin-bottom: 40px;
+	color: #bd8d4e;
+	font-weight: bold;
+}
+
+.etat {
+	display: inline-block;
+	padding: 4px 14px;
+	border-radius: 20px;
+	font-size: 13px;
+	font-weight: bold;
+	margin-bottom: 15px;
+}
+
+.fini {
+	background-color: #d6e8d2;
+	color: #2d5a27;
+}
+
+.en-cours {
+	background-color: #f5e3c1;
+	color: #7a5212;
+}
+
+.a-venir {
+	background-color: #e3e3e3;
+	color: #555555;
+}
+
+.page-projet h1 {
+	font-size: 38px;
+	margin-bottom: 10px;
+}
+
+.infos {
+	color: #716b63;
+	margin-bottom: 25px;
+}
+
+.page-projet h2 {
+	font-size: 20px;
+	margin: 30px 0 12px 0;
+}
+
+.outils {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.outils li {
+	padding: 5px 14px;
+	border: 1px solid #171717;
+	border-radius: 20px;
+	font-size: 14px;
+}
+
+.lien-github {
+	display: inline-block;
+	margin-top: 30px;
+	color: #bd8d4e;
+	font-weight: bold;
+	border-bottom: 1px solid #bd8d4e;
+}
+
+
+/* ---------- Mobile et tablette ---------- */
+@media (max-width: 900px) {
+
+	html {
+		scroll-snap-type: none;
+	}
+
+	header {
+		padding: 0 20px;
+	}
+
+	.logo {
+		display: none;
+	}
+
+	nav ul {
+		gap: 12px;
+	}
+
+	nav a, .lien-contact {
+		font-size: 12px;
+	}
+
+	.ecran, .page-projet {
+		padding: 100px 20px 40px 20px;
+	}
+
+	h2 {
+		font-size: 30px;
+	}
+
+	.accueil h1 {
+		font-size: 34px;
+	}
+
+	.titre-section {
+		display: block;
+	}
+
+	.titre-section p {
+		margin-top: 15px;
+	}
+
+	.etapes, .liste-projets, .contact-contenu {
+		display: block;
+	}
+
+	.etape, .carte-projet, .contact-texte, .coordonnees {
+		width: 100%;
+	}
+
+	.etape, .carte-projet {
+		margin-bottom: 25px;
+	}
+
+	.contact-texte {
+		margin-bottom: 40px;
+	}
+
+	.categorie {
+		width: 100%;
+	}
+
+	footer {
+		flex-wrap: wrap;
+		gap: 5px 20px;
+	}
+}
