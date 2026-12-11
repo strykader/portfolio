@@ -216,11 +216,16 @@ nav a:hover, .lien-contact:hover {
 .image-projet {
 	height: 160px;
 	margin: 12px 0 18px 0;
+	width: 100%;
 	background-color: #e4d7c4;
 	display: flex;
 	justify-content: center;
 	align-items: center;
 	font-size: 22px;
+}
+.image-affiche-projet {
+	max-width: 700px;
+	margin-bottom: 20px;
 }
 
 .carte-projet h3 {
@@ -298,7 +303,7 @@ a.pastille:hover {
 .contact-contenu {
 	display: flex;
 	align-items: center;
-	gap: 80px;
+	gap: 20px;
 }
 
 .contact-texte {
@@ -345,7 +350,8 @@ a.pastille:hover {
 footer {
 	display: flex;
 	justify-content: space-between;
-	margin-top: 50px;
+	align-items: flex-end;
+	margin-top: 200px;
 	padding-top: 15px;
 	border-top: 1px solid #3a3733;
 	font-size: 12px;
@@ -437,6 +443,13 @@ footer a {
 	border-bottom: 1px solid #bd8d4e;
 }
 
+.lien-github-prive {
+	display: inline-block;
+	font-style: italic;
+	margin-top: 30px;
+	color: #bd8d4e;
+	font-weight: bold;
+}
 
 /* ---------- Mobile et tablette ---------- */
 @media (max-width: 900px) {
